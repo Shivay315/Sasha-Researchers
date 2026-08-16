@@ -1,0 +1,16 @@
+# Runtime requirements for the restoration pipeline.
+#
+# inference.py imports ONLY numpy and torch. That is deliberate: the official
+# benchmark measures end-to-end wall time including interpreter start-up, and
+# every extra import costs real milliseconds.
+#
+# The code uses no version-specific APIs and runs on torch >= 2.0. The pinned
+# versions below are the ones that produced the submitted checkpoint.
+
+# --- required to run inference ---
+numpy==2.4.6
+torch==2.12.0
+
+# --- optional: only for demo/tools/compare.py to render comparison.png ---
+# The PSNR table prints without it; only the image panel is skipped.
+matplotlib==3.10.9

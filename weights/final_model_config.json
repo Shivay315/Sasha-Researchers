@@ -1,0 +1,62 @@
+{
+ "arch": "edsr_unet",
+ "arch_kwargs": {
+  "width": 40,
+  "enc": [
+   2,
+   2
+  ],
+  "mid": 3,
+  "dec": [
+   2,
+   2
+  ]
+ },
+ "cfg": {
+  "exp_id": "O3_cont2_p72",
+  "model": "edsr_unet",
+  "model_kwargs": {
+   "width": 40,
+   "enc": [
+    2,
+    2
+   ],
+   "mid": 3,
+   "dec": [
+    2,
+    2
+   ]
+  },
+  "loss": {
+   "charbonnier": 1.0
+  },
+  "lr_patch": 72,
+  "batch_size": 8,
+  "iters": 9000,
+  "lr": 0.0005,
+  "min_lr": 1e-06,
+  "weight_decay": 0.0,
+  "warmup": 200,
+  "optimizer": "adamw",
+  "scheduler": "cosine",
+  "betas": [
+   0.9,
+   0.99
+  ],
+  "grad_clip": 1.0,
+  "augment": true,
+  "synth_prob": 0.35,
+  "synth_cfg": {},
+  "eval_every": 1000,
+  "eval_n": 96,
+  "log_every": 1000,
+  "seed": 0,
+  "threads": 2,
+  "ema": 0.999,
+  "resume": "checkpoints/O2_cont_p72_best.pt",
+  "max_seconds": 11000,
+  "channels_last": true,
+  "eval_both": true
+ },
+ "source_checkpoint": "checkpoints/O3_cont2_p72_best.pt"
+}

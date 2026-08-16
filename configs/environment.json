@@ -1,0 +1,15 @@
+{
+ "python": "3.14.5",
+ "platform": "Windows-10-10.0.19045-SP0",
+ "machine": "AMD64",
+ "cpu": "Intel Core i5-6400 @ 2.70GHz, 4 cores/4 threads",
+ "ram_gb": 7.87,
+ "gpu": "Intel HD Graphics 530 (no CUDA)",
+ "torch": "2.12.0+cpu",
+ "cuda_available": false,
+ "numpy": "2.4.6",
+ "opencv": "4.13.0",
+ "skimage": "0.26.0",
+ "lpips": "0.1.4",
+ "torchvision": "0.27.0"
+}

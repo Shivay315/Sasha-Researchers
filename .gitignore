@@ -1,0 +1,32 @@
+# --- python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# --- os / editor ---
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
+
+# --- large data supplied by KLA, not redistributed ---
+# The full train/ and Test_NoisyLR/ sets are NOT part of this repository.
+# Only the small demo subset in demo/ is tracked.
+train/
+Test_NoisyLR/
+*.zip
+
+# --- bulk inference outputs ---
+# Restorations of the full 400-image test set (~102 MB) are regenerable in
+# ~31 s; keep them out of git. The 5 demo outputs in demo/output/ ARE tracked
+# on purpose, so the reference result ships with the repository.
+restored/
+final_submission/
+!demo/output/
+!demo/output/*.npy
+
+# NOTE: weights/final_model.pt (3.7 MB) IS tracked deliberately -- the
+# repository is useless without it and it is far below GitHub's 100 MB limit.

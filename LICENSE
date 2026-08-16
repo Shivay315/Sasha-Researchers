@@ -1,0 +1,32 @@
+MIT License
+
+Copyright (c) 2026 <<TEAM NAME>>
+
+>>> ACTION REQUIRED BEFORE PUSHING <<<
+Replace <<TEAM NAME>> above with your team or team members' names, and confirm
+that MIT is the licence you actually want. MIT was chosen as the common default
+for hackathon repositories; it was NOT dictated by the project. If your college
+or the KLA / SEMICON India Hackathon 2026 terms assign ownership of submissions
+differently, replace this file accordingly, or delete it and state the licensing
+position in README.md instead. Delete these five lines once decided.
+
+Note: the KLA-supplied datasets (train/, Test_NoisyLR/) are NOT covered by this
+licence and are not redistributed in this repository.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
